@@ -63,7 +63,9 @@ class ConfigureWLKuma {
             int m = Integer.parseInt(c.readLine("Refresh minutes (0,5,15,30,60): "));
             if(!java.util.Set.of(0,5,15,30,60).contains(m)) throw new IllegalArgumentException("Invalid interval");
             properties.put("minutes", m);
-            properties.put("manage","yes".equalsIgnoreCase(c.readLine("Enable controls (yes/no): ")));
+            if(properties.containsKey("manage")) properties.put("manage","yes".equalsIgnoreCase(c.readLine("Enable controls (yes/no): ")));
+            if(properties.containsKey("online")) properties.put("online","yes".equalsIgnoreCase(c.readLine("Online aircraft lookup (yes/no): ")));
+            if(properties.containsKey("hide")) properties.put("hide","yes".equalsIgnoreCase(c.readLine("Hide stopped guests (yes/no): ")));
         }
         return Serializer.serialize(properties);
     }

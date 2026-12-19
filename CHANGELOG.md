@@ -1,3 +1,7 @@
+# v0.2.0 development preview
+
+Requires WristLab Gateway v2. Adds deeper browsing, service summaries, favourites, diagnostics and charts on supported metrics. Management requires explicit grants.
+
 # WristLab Kuma v0.1.0
 
 Initial Connect IQ preview for Forerunner 170 and 170 Music. Includes a cached glance, touch navigation and read-only monitoring through a self-hosted WristLab Gateway with the v1 summary API. Requires the matching gateway integration and an app token. Other devices are untested.

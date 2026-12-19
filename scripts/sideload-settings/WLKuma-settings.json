@@ -74,27 +74,10 @@
     "configMin" : null,
     "configMax" : null,
     "configMaxLength" : null
-  }, {
-    "key" : "manage",
-    "valueType" : "boolean",
-    "defaultValue" : false,
-    "configTitle" : "manage",
-    "configPrompt" : null,
-    "configType" : "boolean",
-    "configError" : null,
-    "configHelpUrl" : null,
-    "configReadonly" : false,
-    "configRequired" : false,
-    "configOptions" : null,
-    "configMin" : null,
-    "configMax" : null,
-    "configMaxLength" : null
   } ],
   "supportsLiveValidation" : false,
   "languages" : {
     "valyrian" : {
-      "M15" : "15",
-      "baseUrl" : "Gateway HTTPS URL (no trailing slash)",
       "M0" : "Off",
       "instanceName" : "Instance name",
       "minutes" : "Refresh minutes",
@@ -103,7 +86,11 @@
       "M30" : "30",
       "token" : "Access token",
       "manage" : "Enable controls",
-      "AppName" : "WristLab Kuma"
+      "AppName" : "WristLab Kuma",
+      "M15" : "15",
+      "baseUrl" : "Gateway HTTPS URL (no trailing slash)",
+      "hide" : "Hide stopped guests",
+      "online" : "Look up aircraft type and registration"
     }
   }
 }
