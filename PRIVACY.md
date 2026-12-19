@@ -1,0 +1,1 @@
+The app sends its scoped token to the configured gateway over HTTPS through Garmin Connect. Readings are cached on the watch. Keep generated settings private, delete local copies after transfer and revoke access before transferring the watch. No developer analytics are included.

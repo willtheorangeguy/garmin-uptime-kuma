@@ -1,0 +1,109 @@
+{
+  "settings" : [ {
+    "key" : "baseUrl",
+    "valueType" : "string",
+    "defaultValue" : "",
+    "configTitle" : "baseUrl",
+    "configPrompt" : null,
+    "configType" : "alphaNumeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "token",
+    "valueType" : "string",
+    "defaultValue" : "",
+    "configTitle" : "token",
+    "configPrompt" : null,
+    "configType" : "password",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "instanceName",
+    "valueType" : "string",
+    "defaultValue" : "",
+    "configTitle" : "instanceName",
+    "configPrompt" : null,
+    "configType" : "alphaNumeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "minutes",
+    "valueType" : "number",
+    "defaultValue" : 15,
+    "configTitle" : "minutes",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "M0",
+      "value" : 0
+    }, {
+      "display" : "M5",
+      "value" : 5
+    }, {
+      "display" : "M15",
+      "value" : 15
+    }, {
+      "display" : "M30",
+      "value" : 30
+    }, {
+      "display" : "M60",
+      "value" : 60
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "manage",
+    "valueType" : "boolean",
+    "defaultValue" : false,
+    "configTitle" : "manage",
+    "configPrompt" : null,
+    "configType" : "boolean",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  } ],
+  "supportsLiveValidation" : false,
+  "languages" : {
+    "valyrian" : {
+      "M15" : "15",
+      "baseUrl" : "Gateway HTTPS URL (no trailing slash)",
+      "M0" : "Off",
+      "instanceName" : "Instance name",
+      "minutes" : "Refresh minutes",
+      "M60" : "60",
+      "M5" : "5",
+      "M30" : "30",
+      "token" : "Access token",
+      "manage" : "Enable controls",
+      "AppName" : "WristLab Kuma"
+    }
+  }
+}
