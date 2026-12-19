@@ -1,4 +1,6 @@
-# v0.2.0 development preview
+# v0.2.0
+
+Compare monitor instances, check uptime, certificate expiry and recent status changes.
 
 Requires WristLab Gateway v2. Adds deeper browsing, service summaries, favourites, diagnostics and charts on supported metrics. Management requires explicit grants.
 
