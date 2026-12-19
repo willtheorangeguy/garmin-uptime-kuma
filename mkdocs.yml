@@ -16,6 +16,8 @@ nav:
   - Usage: usage.md
   - Troubleshooting: troubleshooting.md
   - Compatibility: compatibility.md
+  - FAQ: faq.md
+  - Gateway API: api.md
   - Architecture: architecture.md
   - Development: development.md
   - Privacy: privacy.md
